@@ -1,4 +1,4 @@
-{% set version = "2.5.2" %}
+{% set version = "2.6.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/dbplyr_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/dbplyr/dbplyr_{{ version }}.tar.gz
-  sha256: 215ae869bcdfb55ea9391086a816185fdd7174579437252d5f96ba87ef6d3b89
+  sha256: 3672daf73f7f0238a2c547dce5d4fb31e50235bca796c710d6f7caf49c212bd8
 
 build:
   number: 0
